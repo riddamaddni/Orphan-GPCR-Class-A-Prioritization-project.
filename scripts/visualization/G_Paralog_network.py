@@ -33,7 +33,7 @@ from pathlib import Path
 # ---------------------------------------------------------------
 # CONFIG
 # ---------------------------------------------------------------
-PROJECT_ROOT = Path(r"C:\Users\haroo\OneDrive\Desktop\OGPP")
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = PROJECT_ROOT / "data"
 FIGURES_DIR = PROJECT_ROOT / "figures"
 

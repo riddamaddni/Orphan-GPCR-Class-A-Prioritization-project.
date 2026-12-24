@@ -12,7 +12,7 @@ Writes:
     data/OGPP_master_spreadsheet_v6.xlsx
 
 Run from the project root with the venv activated:
-    python scripts\13_uniprot_to_ensembl.py
+    python scripts\pipeline\13_uniprot_to_ensembl.py
 """
 
 import sys
@@ -22,7 +22,7 @@ from pathlib import Path
 import pandas as pd
 import requests
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 MASTER_V5_PATH = PROJECT_ROOT / "data" / "OGPP_master_spreadsheet_v5.xlsx"
 MASTER_V6_PATH = PROJECT_ROOT / "data" / "OGPP_master_spreadsheet_v6.xlsx"
 

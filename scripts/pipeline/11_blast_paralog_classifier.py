@@ -15,7 +15,7 @@ Writes:
     data/blast/best_hit_summary.csv
 
 Run from the project root with the venv activated:
-    python scripts\07c_best_hit_summary.py
+    python scripts\pipeline\11_blast_paralog_classifier.py
 """
 
 import re
@@ -27,7 +27,7 @@ import pandas as pd
 # ---------------------------------------------------------------
 # CONFIG
 # ---------------------------------------------------------------
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 BLAST_RESULTS_PATH = PROJECT_ROOT / "data" / "blast" / "blast_results.tsv"
 MASTER_V4_PATH = PROJECT_ROOT / "data" / "OGPP_master_spreadsheet_v4.xlsx"
 OUTPUT_PATH = PROJECT_ROOT / "data" / "blast" / "best_hit_summary.csv"

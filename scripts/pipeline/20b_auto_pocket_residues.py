@@ -21,7 +21,7 @@ Method:
 Requires: biopython, numpy, pandas
 
 Usage:
-    python scripts/20b_auto_pocket_residues.py
+    python scripts/pipeline/20b_auto_pocket_residues.py
 """
 
 import re
@@ -31,7 +31,7 @@ from pathlib import Path
 from Bio.PDB import PDBParser
 from Bio.PDB.NeighborSearch import NeighborSearch
 
-PROJECT_ROOT = Path(r"C:\Users\haroo\OneDrive\Desktop\OGPP")
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = PROJECT_ROOT / "data"
 STRUCTURES_DIR = PROJECT_ROOT / "Structures"
 

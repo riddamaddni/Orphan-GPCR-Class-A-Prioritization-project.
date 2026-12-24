@@ -68,7 +68,7 @@ from pathlib import Path
 # ---------------------------------------------------------------
 # CONFIG — adjust paths if your project structure differs
 # ---------------------------------------------------------------
-PROJECT_ROOT = Path(r"C:\Users\haroo\OneDrive\Desktop\OGPP")
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = PROJECT_ROOT / "data"
 
 INPUT_FILE = DATA_DIR / "OGPP_master_spreadsheet_v7.xlsx"

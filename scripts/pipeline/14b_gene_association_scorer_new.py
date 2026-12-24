@@ -53,7 +53,7 @@ from pathlib import Path
 # Config
 # ---------------------------------------------------------------------------
 
-BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = Path(__file__).resolve().parents[2]
 DATA_DIR = BASE_DIR / "data"
 CACHE_DIR = BASE_DIR / "cache"
 OT_CACHE = CACHE_DIR / "opentargets"

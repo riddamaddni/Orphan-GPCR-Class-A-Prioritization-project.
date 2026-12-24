@@ -46,7 +46,7 @@ Results are cached under cache/string/ and cache/opentargets/ so
 re-runs skip already-fetched data.
 
 Usage:
-    py -3.11 scripts/06_string_opentargets_scorer.py
+    py -3.11 scripts/pipeline/06_string_opentargets_scorer.py
 """
 
 import json
@@ -57,7 +57,7 @@ import pandas as pd
 import requests
 
 # ── Paths ────────────────────────────────────────────────────────────────────
-BASE        = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BASE        = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 MASTER_V3   = os.path.join(BASE, "data", "OGPP_master_spreadsheet_v3.xlsx")
 OUTPUT_CSV  = os.path.join(BASE, "data", "network_disease_scores.csv")
 OUTPUT_V4   = os.path.join(BASE, "data", "OGPP_master_spreadsheet_v4.xlsx")

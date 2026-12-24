@@ -20,7 +20,7 @@ Writes:
     data/OGPP_master_spreadsheet_v7.xlsx    (updated with Nv columns)
 
 Run from the project root with the venv activated:
-    py -3.11 scripts\18_Nv_merger.py
+    py -3.11 scripts\pipeline/18_Nv_merger.py
 """
 
 import sys
@@ -28,7 +28,7 @@ from pathlib import Path
 
 import pandas as pd
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = PROJECT_ROOT / "data"
 
 SOURCE_PATH = DATA_DIR / "OGPP_master_spreadsheet_v7.xlsx"

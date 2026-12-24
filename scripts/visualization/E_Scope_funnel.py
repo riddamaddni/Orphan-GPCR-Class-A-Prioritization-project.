@@ -22,7 +22,7 @@ from pathlib import Path
 # ---------------------------------------------------------------
 # CONFIG
 # ---------------------------------------------------------------
-PROJECT_ROOT = Path(r"C:\Users\haroo\OneDrive\Desktop\OGPP")
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 FIGURES_DIR = PROJECT_ROOT / "figures"
 OUTPUT_FILE = FIGURES_DIR / "scope_funnel_diagram.png"
 

@@ -13,7 +13,7 @@ Writes:
     data/OGPP_master_spreadsheet_v4.xlsx
 
 Run from the project root with the venv activated:
-    python scripts\06b_expression_merger.py
+    python scripts\pipeline\09_expression_merger.py
 """
 
 import pandas as pd
@@ -23,7 +23,7 @@ from pathlib import Path
 # ---------------------------------------------------------------
 # CONFIG - adjust paths/thresholds here if your setup differs
 # ---------------------------------------------------------------
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 GTEX_RAW_PATH = PROJECT_ROOT / "data" / "gtex_expression_raw.csv"
 MASTER_V3_PATH = PROJECT_ROOT / "data" / "OGPP_master_spreadsheet_v3.xlsx"
 MASTER_V4_PATH = PROJECT_ROOT / "data" / "OGPP_master_spreadsheet_v4.xlsx"

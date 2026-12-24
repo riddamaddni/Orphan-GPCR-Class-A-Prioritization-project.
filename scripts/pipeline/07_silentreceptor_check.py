@@ -23,7 +23,7 @@ Run this AFTER script 06 has populated data/network_disease_scores.csv
 and cache/string/.
 
 Usage:
-    py -3.11 scripts/07_silent_receptor_diagnostic.py
+    py -3.11 scripts/pipeline/07_silentreceptor_check.py
 """
 
 import json
@@ -32,7 +32,7 @@ import os
 import pandas as pd
 import requests
 
-BASE        = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BASE        = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 MASTER_V3   = os.path.join(BASE, "data", "OGPP_master_spreadsheet_v3.xlsx")
 SCORES_CSV  = os.path.join(BASE, "data", "network_disease_scores.csv")
 OUTPUT_CSV  = os.path.join(BASE, "data", "silent_receptor_diagnostic.csv")

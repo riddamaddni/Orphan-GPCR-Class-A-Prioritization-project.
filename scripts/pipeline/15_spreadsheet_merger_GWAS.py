@@ -21,7 +21,7 @@ Writes:
     data/OGPP_master_spreadsheet_v7.xlsx
 
 Run from the project root with the venv activated:
-    python scripts\15_spreadsheet_merger_GWAS.py
+    python scripts\pipeline\15_spreadsheet_merger_GWAS.py
 """
 
 import sys
@@ -32,7 +32,7 @@ import pandas as pd
 # ---------------------------------------------------------------
 # CONFIG
 # ---------------------------------------------------------------
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 SCORES_PATH = PROJECT_ROOT / "data" / "genetic_association_scores.csv"
 MASTER_V6_PATH = PROJECT_ROOT / "data" / "OGPP_master_spreadsheet_v6.xlsx"
 MASTER_V7_PATH = PROJECT_ROOT / "data" / "OGPP_master_spreadsheet_v7.xlsx"

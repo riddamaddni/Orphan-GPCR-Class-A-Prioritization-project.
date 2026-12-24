@@ -33,7 +33,7 @@ SETUP REQUIRED:
     still runs IntAct + the GPCR-machinery probe.
 
 Usage:
-    py -3.11 scripts/08_silent_receptor_crosscheck.py
+    py -3.11 scripts/pipeline/08_silent_receptor_crosscheck.py
 """
 
 import json
@@ -43,7 +43,7 @@ import time
 import pandas as pd
 import requests
 
-BASE            = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BASE            = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DIAGNOSTIC_CSV  = os.path.join(BASE, "data", "silent_receptor_diagnostic.csv")
 OUTPUT_CSV      = os.path.join(BASE, "data", "silent_receptor_crosscheck.csv")
 BIOGRID_KEY_FILE = os.path.join(BASE, "data", "biogrid_api_key.txt")

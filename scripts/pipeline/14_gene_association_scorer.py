@@ -19,7 +19,7 @@ Pipeline:
   6. Write data/genetic_association_scores.csv
 
 Run:
-    python scripts/06_opentargets_scorer.py
+    python scripts/pipeline/14_gene_association_scorer.py
 
 Requires: requests, pandas, openpyxl  (already in your venv per handoff doc)
 """
@@ -34,7 +34,7 @@ import requests
 # --------------------------------------------------------------------------
 # CONFIG - adjust paths if your folder layout differs
 # --------------------------------------------------------------------------
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 MASTER_SPREADSHEET = PROJECT_ROOT / "data" / "OGPP_master_spreadsheet_v3.xlsx"
 UNIPROT_ID_COLUMN = "UniProt accession ID"
 

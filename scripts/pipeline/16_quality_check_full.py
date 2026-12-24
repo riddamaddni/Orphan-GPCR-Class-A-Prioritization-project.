@@ -32,7 +32,7 @@ Reads:
     data/dogsitescorer_results/
 
 Run:
-    py -3.11 scripts/15_quality_check_full.py
+    py -3.11 scripts/pipeline/16_quality_check_full.py
 """
 
 import os
@@ -41,7 +41,7 @@ from pathlib import Path
 
 import pandas as pd
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 DATA = PROJECT_ROOT / "data"
 
 MASTER_XLSX = DATA / "OGPP_master_spreadsheet_v7.xlsx"

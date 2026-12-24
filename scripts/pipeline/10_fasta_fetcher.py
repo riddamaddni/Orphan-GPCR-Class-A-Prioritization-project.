@@ -14,7 +14,7 @@ Writes:
     data/blast/fasta_fetch_log.csv          (per-receptor fetch status)
 
 Run from the project root with the venv activated:
-    python scripts\07a_fasta_fetcher.py
+    python scripts\pipeline\10_fasta_fetcher.py
 """
 
 import sys
@@ -27,7 +27,7 @@ import requests
 # ---------------------------------------------------------------
 # CONFIG - adjust paths/column names here if your setup differs
 # ---------------------------------------------------------------
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 MASTER_V4_PATH = PROJECT_ROOT / "data" / "OGPP_master_spreadsheet_v4.xlsx"
 BLAST_DIR = PROJECT_ROOT / "data" / "blast"
 OUTPUT_FASTA_PATH = BLAST_DIR / "query_sequences.fasta"

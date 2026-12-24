@@ -27,13 +27,13 @@ HOW TO RUN:
   2. Fill in the config CSV described below.
 
   3. Run headless (no GUI popup) from your terminal:
-         pymol -cq scripts\\08_pymol_dossier_figures.py
+         pymol -cq scripts\\visualization\\20_pymol_dossier_figure.py
 
      NOTE: this must be run via the `pymol` command, not plain `python`,
      because it imports pymol.cmd which needs PyMOL's own launcher.
      If `pymol -cq` isn't recognized, use the full path to your venv's
      installed pymol executable, or run:
-         python -m pymol -cq scripts\\08_pymol_dossier_figures.py
+         python -m pymol -cq scripts\\visualization\\20_pymol_dossier_figure.py
 
 ------------------------------------------------------------------------------
 CONFIG CSV FORMAT — create this file yourself:
@@ -71,7 +71,7 @@ from pymol import cmd
 # ---------------------------------------------------------------
 # CONFIG
 # ---------------------------------------------------------------
-PROJECT_ROOT = Path(r"C:\Users\haroo\OneDrive\Desktop\OGPP")
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = PROJECT_ROOT / "data"
 FIGURES_DIR = PROJECT_ROOT / "figures"
 
