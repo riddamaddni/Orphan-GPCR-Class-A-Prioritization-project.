@@ -1,0 +1,380 @@
+{
+  "data": {
+    "target": {
+      "associatedDiseases": {
+        "count": 60,
+        "rows": [
+          {
+            "score": 0.2814789628460368,
+            "disease": {
+              "id": "MONDO_0005165",
+              "name": "benign neoplasm",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.22359396872464068,
+            "disease": {
+              "id": "MONDO_0005328",
+              "name": "eye disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0024458"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.08993109797327743,
+            "disease": {
+              "id": "MONDO_0005105",
+              "name": "melanoma",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.08536268032509153,
+            "disease": {
+              "id": "MONDO_0005070",
+              "name": "neoplasm",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04393647441348331,
+            "disease": {
+              "id": "MONDO_0004992",
+              "name": "cancer",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03527434390823988,
+            "disease": {
+              "id": "MONDO_0005012",
+              "name": "cutaneous melanoma",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03231819187425196,
+            "disease": {
+              "id": "MONDO_0005575",
+              "name": "colorectal cancer",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0010282"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.028975060607280622,
+            "disease": {
+              "id": "MONDO_0013662",
+              "name": "Barrett esophagus",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.02616859661997113,
+            "disease": {
+              "id": "MONDO_0007915",
+              "name": "systemic lupus erythematosus",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005046"
+                },
+                {
+                  "id": "MONDO_0002118"
+                },
+                {
+                  "id": "OTAR_0000006"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.02616859661997113,
+            "disease": {
+              "id": "MONDO_0005306",
+              "name": "ankylosing spondylitis",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005046"
+                },
+                {
+                  "id": "OTAR_0000006"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.02587058982792912,
+            "disease": {
+              "id": "MONDO_0009685",
+              "name": "Miyoshi myopathy",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "OTAR_0000006"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.024998381370873225,
+            "disease": {
+              "id": "MONDO_0005140",
+              "name": "ovarian carcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                },
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "OTAR_0000017"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.014843655585114026,
+            "disease": {
+              "id": "MONDO_0005005",
+              "name": "clear cell renal carcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002118"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.013612895662019009,
+            "disease": {
+              "id": "MONDO_0002447",
+              "name": "endometrial carcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                },
+                {
+                  "id": "OTAR_0000017"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.012069062234780274,
+            "disease": {
+              "id": "MONDO_0004989",
+              "name": "breast carcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000017"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.009021305882899604,
+            "disease": {
+              "id": "HP_0001636",
+              "name": "Tetralogy of Fallot",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.008869916512432843,
+            "disease": {
+              "id": "MONDO_0024331",
+              "name": "colorectal carcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0010282"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.008869916512432843,
+            "disease": {
+              "id": "EFO_0009659",
+              "name": "aneurysm",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.00813075680306344,
+            "disease": {
+              "id": "HP_0000739",
+              "name": "Anxiety",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.007781823981293302,
+            "disease": {
+              "id": "MONDO_0004953",
+              "name": "invasive ductal breast carcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000017"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0073915970936940375,
+            "disease": {
+              "id": "MONDO_0005106",
+              "name": "lipoma",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000006"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0073915970936940375,
+            "disease": {
+              "id": "MONDO_0018177",
+              "name": "glioblastoma",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0073915970936940375,
+            "disease": {
+              "id": "MONDO_0005335",
+              "name": "colorectal neoplasm",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0010282"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0073915970936940375,
+            "disease": {
+              "id": "MONDO_0007254",
+              "name": "breast cancer",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000017"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0073915970936940375,
+            "disease": {
+              "id": "MONDO_0021230",
+              "name": "uterine cervix neoplasm",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000017"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

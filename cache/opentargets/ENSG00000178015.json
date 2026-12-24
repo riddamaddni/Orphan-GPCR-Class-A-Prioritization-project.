@@ -1,0 +1,389 @@
+{
+  "data": {
+    "target": {
+      "associatedDiseases": {
+        "count": 32,
+        "rows": [
+          {
+            "score": 0.24088868221661455,
+            "disease": {
+              "id": "MONDO_0003150",
+              "name": "male reproductive system disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000017"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.11564668272913618,
+            "disease": {
+              "id": "EFO_0004329",
+              "name": "alcohol drinking",
+              "therapeuticAreas": [
+                {
+                  "id": "GO_0008150"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.11564668272913618,
+            "disease": {
+              "id": "MONDO_0005324",
+              "name": "seasonal allergic rhinitis",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000010"
+                },
+                {
+                  "id": "MONDO_0005046"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06115068275613077,
+            "disease": {
+              "id": "MONDO_0018054",
+              "name": "familial atrial fibrillation",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.058049907775326114,
+            "disease": {
+              "id": "Orphanet_871",
+              "name": "Familial progressive cardiac conduction defect",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.05706312956331796,
+            "disease": {
+              "id": "MONDO_0008685",
+              "name": "Wolff-Parkinson-White syndrome",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0004995"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "OTAR_0000006"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04926499462947075,
+            "disease": {
+              "id": "MONDO_0012061",
+              "name": "familial sick sinus syndrome",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0004995"
+                },
+                {
+                  "id": "OTAR_0000006"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.049139337478877956,
+            "disease": {
+              "id": "MONDO_0007174",
+              "name": "Lown-Ganong-Levine syndrome",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.049139337478877956,
+            "disease": {
+              "id": "Orphanet_844",
+              "name": "Atrial tachyarrhythmia with short PR interval",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04891019796897344,
+            "disease": {
+              "id": "Orphanet_247",
+              "name": "Arrhythmogenic right ventricular dysplasia",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04891019796897344,
+            "disease": {
+              "id": "MONDO_0012434",
+              "name": "arrhythmogenic right ventricular dysplasia 10",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0004995"
+                },
+                {
+                  "id": "OTAR_0000006"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04851844332300766,
+            "disease": {
+              "id": "MONDO_0015263",
+              "name": "Brugada syndrome",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0004995"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04264951523061459,
+            "disease": {
+              "id": "EFO_0004138",
+              "name": "bundle branch block",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0004995"
+                },
+                {
+                  "id": "OTAR_0000006"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04264951523061459,
+            "disease": {
+              "id": "MONDO_0007240",
+              "name": "progressive familial heart block, type 1A",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0004995"
+                },
+                {
+                  "id": "OTAR_0000006"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.038207165377304474,
+            "disease": {
+              "id": "MONDO_0005045",
+              "name": "hypertrophic cardiomyopathy",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0004995"
+                },
+                {
+                  "id": "OTAR_0000006"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.038207165377304474,
+            "disease": {
+              "id": "MONDO_0010946",
+              "name": "hypertrophic cardiomyopathy 6",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0004995"
+                },
+                {
+                  "id": "OTAR_0000006"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.038207165377304474,
+            "disease": {
+              "id": "Orphanet_99739",
+              "name": "Rare familial disorder with hypertrophic cardiomyopathy",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.018756569471336495,
+            "disease": {
+              "id": "MONDO_0004846",
+              "name": "placental abruption",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000014"
+                },
+                {
+                  "id": "OTAR_0000017"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.013007157663486587,
+            "disease": {
+              "id": "MONDO_0008170",
+              "name": "ovarian cancer",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "OTAR_0000017"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.013007157663486587,
+            "disease": {
+              "id": "MONDO_0005140",
+              "name": "ovarian carcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                },
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "OTAR_0000017"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.011296991672156908,
+            "disease": {
+              "id": "MONDO_0004950",
+              "name": "gastric carcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0010282"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.008644664968464685,
+            "disease": {
+              "id": "MONDO_0100096",
+              "name": "COVID-19",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005550"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0073915970936940375,
+            "disease": {
+              "id": "MONDO_0005030",
+              "name": "fetal growth restriction",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000014"
+                },
+                {
+                  "id": "OTAR_0000017"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.006436849135758557,
+            "disease": {
+              "id": "MONDO_0005070",
+              "name": "neoplasm",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.00336819192210659,
+            "disease": {
+              "id": "MONDO_0011122",
+              "name": "obesity disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

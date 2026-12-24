@@ -1,0 +1,17 @@
+[
+  {
+    "stringId_A": "9606.ENSP00000390410",
+    "stringId_B": "9606.ENSP00000296271",
+    "preferredName_A": "GPR141",
+    "preferredName_B": "RHO",
+    "ncbiTaxonId": 9606,
+    "score": 0.714,
+    "nscore": 0,
+    "fscore": 0,
+    "pscore": 0,
+    "ascore": 0,
+    "escore": 0,
+    "dscore": 0,
+    "tscore": 0.714
+  }
+]

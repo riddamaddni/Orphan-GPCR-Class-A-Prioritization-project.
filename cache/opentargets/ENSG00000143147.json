@@ -1,0 +1,398 @@
+{
+  "data": {
+    "target": {
+      "associatedDiseases": {
+        "count": 872,
+        "rows": [
+          {
+            "score": 0.6388785208366896,
+            "disease": {
+              "id": "MONDO_0007959",
+              "name": "medulloblastoma",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                },
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.4370765985729456,
+            "disease": {
+              "id": "MONDO_0019828",
+              "name": "pituitary stalk interruption syndrome",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.25297354775929237,
+            "disease": {
+              "id": "MONDO_0005280",
+              "name": "prostatitis",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000017"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.08259288916758528,
+            "disease": {
+              "id": "MONDO_0011060",
+              "name": "early-onset non-syndromic cataract",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0024458"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.08040040347898957,
+            "disease": {
+              "id": "MONDO_0017568",
+              "name": "Prata-Liberal-Goncalves syndrome",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000006"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0768216410250389,
+            "disease": {
+              "id": "Orphanet_98993",
+              "name": "Posterior polar cataract",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0024458"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0749360897354062,
+            "disease": {
+              "id": "MONDO_0020379",
+              "name": "early-onset zonular cataract",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0024458"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.07458801376560983,
+            "disease": {
+              "id": "Orphanet_98994",
+              "name": "Total congenital cataract",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0024458"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.07245490877257142,
+            "disease": {
+              "id": "MONDO_0019200",
+              "name": "retinitis pigmentosa",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0024458"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.07211703097957037,
+            "disease": {
+              "id": "MONDO_0011120",
+              "name": "neural tube defects, folate-sensitive",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.07206230827100518,
+            "disease": {
+              "id": "Orphanet_1377",
+              "name": "Cataract-microcornea syndrome",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0024458"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.07179088677250331,
+            "disease": {
+              "id": "MONDO_0008481",
+              "name": "spondylosis, cervical",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.07142316302997771,
+            "disease": {
+              "id": "Orphanet_98992",
+              "name": "Partial congenital cataract",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0024458"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06989237559120216,
+            "disease": {
+              "id": "Orphanet_98985",
+              "name": "Cataract with Y-shaped suture opacities",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0024458"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06854371710481526,
+            "disease": {
+              "id": "Orphanet_88632",
+              "name": "Familial ocular anterior segment mesenchymal dysgenesis",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0024458"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06836418841650971,
+            "disease": {
+              "id": "MONDO_0018998",
+              "name": "Leber congenital amaurosis",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0024458"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0677896715401877,
+            "disease": {
+              "id": "MONDO_0018969",
+              "name": "craniorachischisis",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06726861732883906,
+            "disease": {
+              "id": "Orphanet_891",
+              "name": "Familial exudative vitreoretinopathy",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0024458"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06702761841204201,
+            "disease": {
+              "id": "MONDO_0017857",
+              "name": "spina bifida-hypospadias syndrome",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06702761841204201,
+            "disease": {
+              "id": "Orphanet_3176",
+              "name": "Spina bifida - hypospadias",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0002118"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06547805221020565,
+            "disease": {
+              "id": "MONDO_0014873",
+              "name": "nevus comedonicus syndrome",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06505734714228956,
+            "disease": {
+              "id": "MONDO_0019351",
+              "name": "isolated spina bifida",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06436910732401004,
+            "disease": {
+              "id": "MONDO_0011414",
+              "name": "Peters anomaly",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0024458"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06434727747392667,
+            "disease": {
+              "id": "MONDO_0020376",
+              "name": "early-onset nuclear cataract",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0024458"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06434487931131404,
+            "disease": {
+              "id": "Orphanet_98988",
+              "name": "Anterior polar cataract",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0024458"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

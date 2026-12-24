@@ -1,0 +1,32 @@
+[
+  {
+    "stringId_A": "9606.ENSP00000366970",
+    "stringId_B": "9606.ENSP00000302676",
+    "preferredName_A": "GPR20",
+    "preferredName_B": "GPR22",
+    "ncbiTaxonId": 9606,
+    "score": 0.974,
+    "nscore": 0,
+    "fscore": 0,
+    "pscore": 0,
+    "ascore": 0,
+    "escore": 0,
+    "dscore": 0,
+    "tscore": 0.974
+  },
+  {
+    "stringId_A": "9606.ENSP00000366970",
+    "stringId_B": "9606.ENSP00000362746",
+    "preferredName_A": "GPR20",
+    "preferredName_B": "GPR21",
+    "ncbiTaxonId": 9606,
+    "score": 0.938,
+    "nscore": 0,
+    "fscore": 0,
+    "pscore": 0,
+    "ascore": 0,
+    "escore": 0,
+    "dscore": 0,
+    "tscore": 0.938
+  }
+]

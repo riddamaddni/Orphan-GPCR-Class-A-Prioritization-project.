@@ -1,0 +1,395 @@
+{
+  "data": {
+    "target": {
+      "associatedDiseases": {
+        "count": 63,
+        "rows": [
+          {
+            "score": 0.1942663313893346,
+            "disease": {
+              "id": "MONDO_0004981",
+              "name": "atrial fibrillation",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.08616953318151249,
+            "disease": {
+              "id": "HP_0011024",
+              "name": "Abnormality of the gastrointestinal tract",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.05982742769538479,
+            "disease": {
+              "id": "MONDO_0013600",
+              "name": "insomnia",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.05927321709433247,
+            "disease": {
+              "id": "EFO_1001841",
+              "name": "sebaceous of Jadassohn nevus",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.05855878523282011,
+            "disease": {
+              "id": "MONDO_0005416",
+              "name": "osteoarthritis, knee",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000006"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.058175956332081814,
+            "disease": {
+              "id": "MONDO_0004989",
+              "name": "breast carcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000017"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.056346144645229634,
+            "disease": {
+              "id": "MONDO_0005173",
+              "name": "actinic keratosis",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                },
+                {
+                  "id": "MONDO_0002051"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.055810649393810495,
+            "disease": {
+              "id": "EFO_0005670",
+              "name": "smoking initiation",
+              "therapeuticAreas": [
+                {
+                  "id": "GO_0008150"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.05499232568860502,
+            "disease": {
+              "id": "MONDO_0005010",
+              "name": "coronary artery disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.05370260216880658,
+            "disease": {
+              "id": "MONDO_0005412",
+              "name": "duodenal ulcer",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0010282"
+                },
+                {
+                  "id": "MONDO_0002051"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.05195553597157539,
+            "disease": {
+              "id": "MONDO_0005096",
+              "name": "squamous cell carcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04208036225440016,
+            "disease": {
+              "id": "MONDO_0002714",
+              "name": "central nervous system cancer",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.041344898343577595,
+            "disease": {
+              "id": "MONDO_0007959",
+              "name": "medulloblastoma",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                },
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.036955222811476104,
+            "disease": {
+              "id": "MONDO_0020560",
+              "name": "atypical teratoid rhabdoid tumor",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.036544469221335904,
+            "disease": {
+              "id": "MONDO_0005489",
+              "name": "dyslexia",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002025"
+                },
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.035494449243918764,
+            "disease": {
+              "id": "MONDO_0006047",
+              "name": "pancreatic adenocarcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0010282"
+                },
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03549192531630158,
+            "disease": {
+              "id": "MONDO_0005310",
+              "name": "atrial flutter",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.035191393763077304,
+            "disease": {
+              "id": "MONDO_0011141",
+              "name": "megaloblastic anemia, folate-responsive",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03468876516070611,
+            "disease": {
+              "id": "MONDO_0013601",
+              "name": "gluthathione peroxidase deficiency",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005046"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.034452234053707904,
+            "disease": {
+              "id": "MONDO_0958023",
+              "name": "lipodystrophy, congenital generalized, type 5",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.033831339897837605,
+            "disease": {
+              "id": "Orphanet_766",
+              "name": "Hemolytic anemia due to red cell pyruvate kinase deficiency",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03318087935359253,
+            "disease": {
+              "id": "MONDO_0019107",
+              "name": "Rh deficiency syndrome",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0005570"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03305522220299973,
+            "disease": {
+              "id": "MONDO_0020458",
+              "name": "hemolytic anemia due to erythrocyte adenosine deaminase overproduction",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005570"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.031998223818601484,
+            "disease": {
+              "id": "MONDO_0012072",
+              "name": "familial partial lipodystrophy, Kobberling type",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.031998223818601484,
+            "disease": {
+              "id": "Orphanet_79084",
+              "name": "Familial partial lipodystrophy, K\u00f6bberling type",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

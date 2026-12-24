@@ -1,0 +1,62 @@
+[
+  {
+    "stringId_A": "9606.ENSP00000302676",
+    "stringId_B": "9606.ENSP00000366970",
+    "preferredName_A": "GPR22",
+    "preferredName_B": "GPR20",
+    "ncbiTaxonId": 9606,
+    "score": 0.974,
+    "nscore": 0,
+    "fscore": 0,
+    "pscore": 0,
+    "ascore": 0,
+    "escore": 0,
+    "dscore": 0,
+    "tscore": 0.974
+  },
+  {
+    "stringId_A": "9606.ENSP00000302676",
+    "stringId_B": "9606.ENSP00000408205",
+    "preferredName_A": "GPR22",
+    "preferredName_B": "LPAR4",
+    "ncbiTaxonId": 9606,
+    "score": 0.864,
+    "nscore": 0,
+    "fscore": 0,
+    "pscore": 0,
+    "ascore": 0,
+    "escore": 0,
+    "dscore": 0,
+    "tscore": 0.864
+  },
+  {
+    "stringId_A": "9606.ENSP00000302676",
+    "stringId_B": "9606.ENSP00000480405",
+    "preferredName_A": "GPR22",
+    "preferredName_B": "GPR1",
+    "ncbiTaxonId": 9606,
+    "score": 0.816,
+    "nscore": 0,
+    "fscore": 0,
+    "pscore": 0,
+    "ascore": 0,
+    "escore": 0,
+    "dscore": 0,
+    "tscore": 0.816
+  },
+  {
+    "stringId_A": "9606.ENSP00000302676",
+    "stringId_B": "9606.ENSP00000265720",
+    "preferredName_A": "GPR22",
+    "preferredName_B": "DUS4L",
+    "ncbiTaxonId": 9606,
+    "score": 0.732,
+    "nscore": 0,
+    "fscore": 0,
+    "pscore": 0,
+    "ascore": 0,
+    "escore": 0,
+    "dscore": 0,
+    "tscore": 0.732
+  }
+]

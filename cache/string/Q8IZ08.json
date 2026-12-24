@@ -1,0 +1,9 @@
+{
+  "gene": "GPR135",
+  "partners": [
+    {
+      "gene": "PTAFR",
+      "string_score": 0.861
+    }
+  ]
+}

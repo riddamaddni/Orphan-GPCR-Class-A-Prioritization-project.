@@ -1,0 +1,377 @@
+{
+  "data": {
+    "target": {
+      "associatedDiseases": {
+        "count": 128,
+        "rows": [
+          {
+            "score": 0.08744998521549414,
+            "disease": {
+              "id": "Orphanet_158681",
+              "name": "Epidermolysis bullosa simplex with circinate migratory erythema",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.08744998521549414,
+            "disease": {
+              "id": "MONDO_0012258",
+              "name": "epidermolysis bullosa simplex 2E, with migratory circinate erythema",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.07853387122122571,
+            "disease": {
+              "id": "MONDO_0030746",
+              "name": "epidermolysis bullosa, junctional 2A, intermediate",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.07455349618627145,
+            "disease": {
+              "id": "Orphanet_303",
+              "name": "Dystrophic epidermolysis bullosa",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0730955036595403,
+            "disease": {
+              "id": "MONDO_0030489",
+              "name": "epidermolysis bullosa simplex 2A, generalized severe",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.07086159876011279,
+            "disease": {
+              "id": "MONDO_0007549",
+              "name": "generalized dominant dystrophic epidermolysis bullosa",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06979885135575278,
+            "disease": {
+              "id": "MONDO_0030748",
+              "name": "epidermolysis bullosa, junctional 3A, intermediate",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06979885135575278,
+            "disease": {
+              "id": "MONDO_0030747",
+              "name": "epidermolysis bullosa, junctional 2B, severe",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06911143282603924,
+            "disease": {
+              "id": "MONDO_0030749",
+              "name": "epidermolysis bullosa, junctional 3B, severe",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06892664289869689,
+            "disease": {
+              "id": "MONDO_0007548",
+              "name": "transient bullous dermolysis of the newborn",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06786964451429864,
+            "disease": {
+              "id": "MONDO_0008218",
+              "name": "Hailey-Hailey disease",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0005046"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06786964451429864,
+            "disease": {
+              "id": "MONDO_0007570",
+              "name": "erythema palmare hereditarium",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06786964451429864,
+            "disease": {
+              "id": "Orphanet_2841",
+              "name": "Familial benign chronic pemphigus",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06786964451429864,
+            "disease": {
+              "id": "Orphanet_231031",
+              "name": "Erythema palmaris hereditarium",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06750006465961395,
+            "disease": {
+              "id": "MONDO_0007554",
+              "name": "epidermolysis bullosa simplex 1B, generalized intermediate",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06750006465961395,
+            "disease": {
+              "id": "Orphanet_79399",
+              "name": "Generalized epidermolysis bullosa simplex, non-Dowling-Meara type",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06718181534030211,
+            "disease": {
+              "id": "Orphanet_89838",
+              "name": "KRT14-related epidermolysis bullosa simplex",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06525301914313095,
+            "disease": {
+              "id": "MONDO_0014014",
+              "name": "epidermolysis bullosa simplex 4, localized or generalized intermediate, autosomal recessive",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06205984919865512,
+            "disease": {
+              "id": "MONDO_0012345",
+              "name": "acral peeling skin syndrome",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06184364498366458,
+            "disease": {
+              "id": "MONDO_0010976",
+              "name": "epidermolysis bullosa simplex 1D, generalized, intermediate or severe, autosomal recessive",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.061594178581752396,
+            "disease": {
+              "id": "MONDO_0019392",
+              "name": "syringocystadenoma papilliferum",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.060130642357200975,
+            "disease": {
+              "id": "MONDO_0013834",
+              "name": "UV-sensitive syndrome 3",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "OTAR_0000020"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.060130642357200975,
+            "disease": {
+              "id": "MONDO_0015797",
+              "name": "UV-sensitive syndrome",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "OTAR_0000020"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.05820143551574684,
+            "disease": {
+              "id": "MONDO_0017906",
+              "name": "amyloidosis cutis dyschromia",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000020"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.05820143551574684,
+            "disease": {
+              "id": "MONDO_0007101",
+              "name": "familial primary localized cutaneous amyloidosis",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "OTAR_0000020"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

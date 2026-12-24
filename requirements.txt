@@ -1,0 +1,9 @@
+biopython
+matplotlib
+numpy>=2.0
+openpyxl
+pandas>=2.0
+pymol-open-source
+requests
+scipy>=1.11
+seaborn

@@ -1,0 +1,56 @@
+{
+  "data": {
+    "target": {
+      "associatedDiseases": {
+        "count": 3,
+        "rows": [
+          {
+            "score": 0.25082265744077376,
+            "disease": {
+              "id": "MONDO_0005559",
+              "name": "neurodegenerative disease",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.01380043229118079,
+            "disease": {
+              "id": "MONDO_0018531",
+              "name": "carcinoma of liver and intrahepatic biliary tract",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002515"
+                },
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "EFO_0010282"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0022174791281082107,
+            "disease": {
+              "id": "MONDO_0018076",
+              "name": "tuberculosis",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005550"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

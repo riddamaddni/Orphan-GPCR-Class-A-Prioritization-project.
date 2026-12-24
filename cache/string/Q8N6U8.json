@@ -1,0 +1,45 @@
+{
+  "gene": "GPR161",
+  "partners": [
+    {
+      "gene": "ARRB2",
+      "string_score": 0.967
+    },
+    {
+      "gene": "FOXE3",
+      "string_score": 0.957
+    },
+    {
+      "gene": "PRKACA",
+      "string_score": 0.944
+    },
+    {
+      "gene": "ARRB1",
+      "string_score": 0.942
+    },
+    {
+      "gene": "TULP3",
+      "string_score": 0.919
+    },
+    {
+      "gene": "PRKACB",
+      "string_score": 0.916
+    },
+    {
+      "gene": "PRKAR1A",
+      "string_score": 0.914
+    },
+    {
+      "gene": "PRKACG",
+      "string_score": 0.875
+    },
+    {
+      "gene": "PRKAR1B",
+      "string_score": 0.797
+    },
+    {
+      "gene": "IFT140",
+      "string_score": 0.759
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "data": {
+    "target": {
+      "associatedDiseases": {
+        "count": 29,
+        "rows": [
+          {
+            "score": 0.4232717810304057,
+            "disease": {
+              "id": "MONDO_0005559",
+              "name": "neurodegenerative disease",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.24996304281730583,
+            "disease": {
+              "id": "EFO_0005670",
+              "name": "smoking initiation",
+              "therapeuticAreas": [
+                {
+                  "id": "GO_0008150"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.22359855068923926,
+            "disease": {
+              "id": "MONDO_0005350",
+              "name": "abdominal aortic aneurysm",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.2064059869212515,
+            "disease": {
+              "id": "EFO_0009659",
+              "name": "aneurysm",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.18523444399443922,
+            "disease": {
+              "id": "MONDO_0005160",
+              "name": "aortic aneurysm",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0752920042962176,
+            "disease": {
+              "id": "MONDO_0008487",
+              "name": "polycystic ovary syndrome",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.05236747165504188,
+            "disease": {
+              "id": "GO_0009410",
+              "name": "response to xenobiotic stimulus",
+              "therapeuticAreas": [
+                {
+                  "id": "GO_0008150"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.05236747165504188,
+            "disease": {
+              "id": "MONDO_0029000",
+              "name": "poisoning",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000009"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03771761462005278,
+            "disease": {
+              "id": "MONDO_0000833",
+              "name": "bone remodeling disease",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000006"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.032124665967229946,
+            "disease": {
+              "id": "MONDO_0006632",
+              "name": "osteoarthritis, hand",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000006"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03158426674946464,
+            "disease": {
+              "id": "MONDO_0009688",
+              "name": "myasthenia gravis",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0005046"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.030602371561801296,
+            "disease": {
+              "id": "MONDO_0000922",
+              "name": "pelvic inflammatory disease",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000017"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.030602371561801296,
+            "disease": {
+              "id": "MONDO_0004580",
+              "name": "retinal degeneration",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0024458"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.02763377066864945,
+            "disease": {
+              "id": "MONDO_0008364",
+              "name": "Raynaud disease",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.026982806772683398,
+            "disease": {
+              "id": "MONDO_0013600",
+              "name": "insomnia",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.023542332365492087,
+            "disease": {
+              "id": "MONDO_0005623",
+              "name": "autoimmune thyroid disease",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "MONDO_0005046"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.02048592516998512,
+            "disease": {
+              "id": "MONDO_0006026",
+              "name": "urinary bladder disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002118"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.011826555349910457,
+            "disease": {
+              "id": "HP_0000027",
+              "name": "Azoospermia",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.011087395640541052,
+            "disease": {
+              "id": "MONDO_0005015",
+              "name": "diabetes mellitus",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0073915970936940375,
+            "disease": {
+              "id": "MONDO_0004992",
+              "name": "cancer",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0073915970936940375,
+            "disease": {
+              "id": "HP_0000722",
+              "name": "Compulsive behaviors",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0044349582562164215,
+            "disease": {
+              "id": "MONDO_0100096",
+              "name": "COVID-19",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005550"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0036957985468470188,
+            "disease": {
+              "id": "MONDO_0005140",
+              "name": "ovarian carcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                },
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "OTAR_0000017"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0036957985468470188,
+            "disease": {
+              "id": "MONDO_0008170",
+              "name": "ovarian cancer",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "OTAR_0000017"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0036957985468470188,
+            "disease": {
+              "id": "MONDO_0004967",
+              "name": "acute lymphoblastic leukemia",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005570"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

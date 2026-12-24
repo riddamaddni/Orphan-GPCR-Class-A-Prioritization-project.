@@ -1,0 +1,440 @@
+{
+  "data": {
+    "target": {
+      "associatedDiseases": {
+        "count": 166,
+        "rows": [
+          {
+            "score": 0.2298458831899701,
+            "disease": {
+              "id": "MONDO_0005135",
+              "name": "parasitic infectious disease",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005550"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.19221975916832587,
+            "disease": {
+              "id": "HP_0003124",
+              "name": "Hypercholesterolemia",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.12072637120106813,
+            "disease": {
+              "id": "MONDO_0019115",
+              "name": "obesity due to melanocortin 4 receptor deficiency",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.09927044966215433,
+            "disease": {
+              "id": "MONDO_0011122",
+              "name": "obesity disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.09595797012301285,
+            "disease": {
+              "id": "HP_0001513",
+              "name": "Obesity",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0959030977806992,
+            "disease": {
+              "id": "Orphanet_217031",
+              "name": "Obesity due to MC3R deficiency",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.09500921757160895,
+            "disease": {
+              "id": "Orphanet_552",
+              "name": "MODY",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "EFO_0000651"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.08441306542069335,
+            "disease": {
+              "id": "MONDO_0019182",
+              "name": "inherited obesity",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.08213273976264507,
+            "disease": {
+              "id": "HP_0009926",
+              "name": "Epiphora",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.08213273976264507,
+            "disease": {
+              "id": "MONDO_0005510",
+              "name": "hydronephrosis",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002118"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.07148637555767871,
+            "disease": {
+              "id": "EFO_0000195",
+              "name": "metabolic syndrome",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000020"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06804786413311327,
+            "disease": {
+              "id": "MONDO_0011565",
+              "name": "metabolic syndrome X",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06532139787970483,
+            "disease": {
+              "id": "MONDO_0018883",
+              "name": "Berardinelli-Seip congenital lipodystrophy",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.05914093830467657,
+            "disease": {
+              "id": "MONDO_0016158",
+              "name": "narcolepsy-cataplexy syndrome",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.05852434975411336,
+            "disease": {
+              "id": "MONDO_0009416",
+              "name": "hypoinsulinemic hypoglycemia and body hemihypertrophy",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0568372752076773,
+            "disease": {
+              "id": "MONDO_0017184",
+              "name": "autosomal dominant hyperinsulinism due to SUR1 deficiency",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.056508759781290906,
+            "disease": {
+              "id": "EFO_1001422",
+              "name": "Sertoli Cell-Only Syndrome",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000017"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.056158069563623424,
+            "disease": {
+              "id": "MONDO_0014098",
+              "name": "CIDEC-related familial partial lipodystrophy",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.05607635135130981,
+            "disease": {
+              "id": "Orphanet_79085",
+              "name": "Familial partial lipodystrophy due to AKT2 mutations",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.05607635135130981,
+            "disease": {
+              "id": "MONDO_0019192",
+              "name": "AKT2-related familial partial lipodystrophy",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.05582626898297315,
+            "disease": {
+              "id": "MONDO_0009294",
+              "name": "glycogen storage disease VI",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.055677205108250326,
+            "disease": {
+              "id": "Orphanet_228429",
+              "name": "Generalized congenital lipodystrophy with myopathy",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0004995"
+                },
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "OTAR_0000006"
+                },
+                {
+                  "id": "EFO_0000651"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.055677205108250326,
+            "disease": {
+              "id": "MONDO_0012923",
+              "name": "congenital generalized lipodystrophy type 3",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.05549508436874737,
+            "disease": {
+              "id": "Orphanet_79084",
+              "name": "Familial partial lipodystrophy, K\u00f6bberling type",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.05549508436874737,
+            "disease": {
+              "id": "MONDO_0012072",
+              "name": "familial partial lipodystrophy, Kobberling type",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

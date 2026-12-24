@@ -1,0 +1,158 @@
+{
+  "data": {
+    "target": {
+      "associatedDiseases": {
+        "count": 10,
+        "rows": [
+          {
+            "score": 0.268794036170355,
+            "disease": {
+              "id": "MONDO_0003689",
+              "name": "familial hemolytic anemia",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0005570"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.23946370194255742,
+            "disease": {
+              "id": "MONDO_0005559",
+              "name": "neurodegenerative disease",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.12243702209214845,
+            "disease": {
+              "id": "MONDO_0021559",
+              "name": "non-autoimmune hemolytic anemia",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005570"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.1208572466104007,
+            "disease": {
+              "id": "EFO_0009659",
+              "name": "aneurysm",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.08068702942825955,
+            "disease": {
+              "id": "MONDO_0005277",
+              "name": "migraine disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.05600358548697068,
+            "disease": {
+              "id": "MONDO_0024239",
+              "name": "congenital anomaly of cardiovascular system",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04158448709335974,
+            "disease": {
+              "id": "MONDO_0019050",
+              "name": "inherited hemoglobinopathy",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0005570"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0036957985468470188,
+            "disease": {
+              "id": "EFO_0000544",
+              "name": "infection",
+              "therapeuticAreas": [
+                {
+                  "id": "GO_0008150"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0014783194187388072,
+            "disease": {
+              "id": "MONDO_0024331",
+              "name": "colorectal carcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0010282"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0,
+            "disease": {
+              "id": "MONDO_0006046",
+              "name": "ovarian serous cystadenocarcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                },
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "OTAR_0000017"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

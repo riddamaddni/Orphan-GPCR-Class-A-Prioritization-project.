@@ -1,0 +1,22 @@
+UniProt_ID,Query_Gene,Best_Non_Self_Hit,Identity_Pct,Alignment_Length,Band,Notes
+Q96LB0,MRGPRX3,MRGX1,83.2,322,Strong,Close paralog - verify ligand/orphan status on IUPHAR
+Q9Y5Y3,GPR45,GPR63,55.4,341,Moderate,Distant family relative - same naming family - verify ligand/orphan status on IUPHAR
+Q6NV75,GPR153,GP162,53.9,445,Moderate,Distant family relative - verify ligand/orphan status on IUPHAR
+Q13585,GPR50,MTR1A,52.0,298,Moderate,Distant family relative - verify ligand/orphan status on IUPHAR
+Q8NDV2,GPR26,GPR78,52.0,327,Moderate,Distant family relative - same naming family - also in your study list (mutual pair - both likely orphan)
+Q96P69,GPR78,GPR26,52.0,327,Moderate,Distant family relative - same naming family - also in your study list (mutual pair - both likely orphan)
+Q86SM5,MRGPRG,MRGX1,38.5,283,Moderate,Distant family relative - verify ligand/orphan status on IUPHAR
+Q96AM1,MRGPRF,MRGRD,37.5,333,Moderate,Distant family relative - verify ligand/orphan status on IUPHAR
+Q49SQ1,GPR33,CML1,36.7,327,Moderate,Distant family relative - verify ligand/orphan status on IUPHAR
+Q99678,GPR20,PAR2,33.3,273,Moderate,Distant family relative - verify ligand/orphan status on IUPHAR
+Q8TDT2,GPR152,P2RY6,33.0,200,Moderate,Distant family relative - verify ligand/orphan status on IUPHAR
+Q9BZJ7,GPR62,GPR61,32.7,379,Moderate,Distant family relative - same naming family - verify ligand/orphan status on IUPHAR
+Q8N6U8,GPR161,5HT1A,32.4,207,Moderate,Distant family relative - verify ligand/orphan status on IUPHAR
+Q8IZ08,GPR135,GALR1,30.3,290,Moderate,Distant family relative - verify ligand/orphan status on IUPHAR
+Q8TDV2,GPR148,5HT5A,29.2,226,Below-threshold,No significant paralog found - isolated receptor
+Q7Z602,GPR141,LPAR6,28.5,239,Below-threshold,No significant paralog found - isolated receptor
+Q96P67,GPR82,LT4R1,27.8,227,Below-threshold,No significant paralog found - isolated receptor
+Q8NGU9,GPR150,V2R,27.7,314,Below-threshold,No significant paralog found - isolated receptor
+Q14439,GPR176,LPAR4,27.4,266,Below-threshold,No significant paralog found - isolated receptor
+Q86SP6,GPR149,ADA1A,27.0,204,Below-threshold,No significant paralog found - isolated receptor
+Q99680,GPR22,ACM4,25.4,228,Below-threshold,No significant paralog found - isolated receptor

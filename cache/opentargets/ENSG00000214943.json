@@ -1,0 +1,173 @@
+{
+  "data": {
+    "target": {
+      "associatedDiseases": {
+        "count": 12,
+        "rows": [
+          {
+            "score": 0.287543104877529,
+            "disease": {
+              "id": "MONDO_0005918",
+              "name": "placenta praevia",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000014"
+                },
+                {
+                  "id": "OTAR_0000017"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.2830611724964775,
+            "disease": {
+              "id": "EFO_0009888",
+              "name": "trauma complication",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000009"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.2558495070557171,
+            "disease": {
+              "id": "EFO_0004329",
+              "name": "alcohol drinking",
+              "therapeuticAreas": [
+                {
+                  "id": "GO_0008150"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.2470126100746476,
+            "disease": {
+              "id": "MONDO_0024647",
+              "name": "urolithiasis",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002118"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.21477747580467418,
+            "disease": {
+              "id": "MONDO_0005649",
+              "name": "appendicitis",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.11087395640541053,
+            "disease": {
+              "id": "MONDO_0014661",
+              "name": "epidermolysis bullosa simplex with nail dystrophy",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0002051"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.02355188455010291,
+            "disease": {
+              "id": "MONDO_0008475",
+              "name": "spondylolisthesis",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "OTAR_0000006"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.021551131433316602,
+            "disease": {
+              "id": "GO_0009410",
+              "name": "response to xenobiotic stimulus",
+              "therapeuticAreas": [
+                {
+                  "id": "GO_0008150"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.021551131433316602,
+            "disease": {
+              "id": "MONDO_0029000",
+              "name": "poisoning",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000009"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0029566388374776143,
+            "disease": {
+              "id": "MONDO_0017610",
+              "name": "epidermolysis bullosa simplex",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0029566388374776143,
+            "disease": {
+              "id": "MONDO_0016648",
+              "name": "multiple epiphyseal dysplasia",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "OTAR_0000006"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0029566388374776143,
+            "disease": {
+              "id": "HP_0008404",
+              "name": "Nail dystrophy",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

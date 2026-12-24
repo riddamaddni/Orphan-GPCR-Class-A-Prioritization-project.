@@ -1,0 +1,9 @@
+{
+  "gene": "MRGPRF",
+  "partners": [
+    {
+      "gene": "NPFF",
+      "string_score": 0.822
+    }
+  ]
+}

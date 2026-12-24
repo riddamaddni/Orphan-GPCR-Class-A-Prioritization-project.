@@ -1,0 +1,13 @@
+{
+  "gene": "GPR50",
+  "partners": [
+    {
+      "gene": "MTNR1A",
+      "string_score": 0.955
+    },
+    {
+      "gene": "MTNR1B",
+      "string_score": 0.938
+    }
+  ]
+}

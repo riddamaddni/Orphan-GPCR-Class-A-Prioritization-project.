@@ -1,0 +1,377 @@
+{
+  "data": {
+    "target": {
+      "associatedDiseases": {
+        "count": 134,
+        "rows": [
+          {
+            "score": 0.4732499585105572,
+            "disease": {
+              "id": "MONDO_0005148",
+              "name": "type 2 diabetes mellitus",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.44748565904964804,
+            "disease": {
+              "id": "HP_0000924",
+              "name": "Abnormality of the skeletal system",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.4163632607504995,
+            "disease": {
+              "id": "EFO_0004875",
+              "name": "mathematical ability",
+              "therapeuticAreas": [
+                {
+                  "id": "GO_0008150"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.4028990040468403,
+            "disease": {
+              "id": "MONDO_0005015",
+              "name": "diabetes mellitus",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.37837917833192797,
+            "disease": {
+              "id": "MONDO_0011122",
+              "name": "obesity disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.37033441355468305,
+            "disease": {
+              "id": "MONDO_0005559",
+              "name": "neurodegenerative disease",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.3643437650751748,
+            "disease": {
+              "id": "EFO_0004337",
+              "name": "intelligence",
+              "therapeuticAreas": [
+                {
+                  "id": "GO_0008150"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.35227685841056905,
+            "disease": {
+              "id": "MONDO_0005277",
+              "name": "migraine disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.3263976662745362,
+            "disease": {
+              "id": "MONDO_0008228",
+              "name": "pernicious anemia",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "MONDO_0005570"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.32006529482386703,
+            "disease": {
+              "id": "MONDO_0013209",
+              "name": "metabolic dysfunction-associated steatotic liver disease",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "MONDO_0002515"
+                },
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.29936362630875135,
+            "disease": {
+              "id": "MONDO_0004382",
+              "name": "laryngeal disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000010"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.28793829932415493,
+            "disease": {
+              "id": "MONDO_0005258",
+              "name": "autism spectrum disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0002025"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.28793829932415493,
+            "disease": {
+              "id": "MONDO_0007743",
+              "name": "attention deficit-hyperactivity disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002025"
+                },
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.28020779810007534,
+            "disease": {
+              "id": "MONDO_0005364",
+              "name": "Graves disease",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "MONDO_0005046"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.25922495556507485,
+            "disease": {
+              "id": "EFO_0006928",
+              "name": "motion sickness",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.25326992156558586,
+            "disease": {
+              "id": "MONDO_0003916",
+              "name": "overnutrition",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.25051352832695917,
+            "disease": {
+              "id": "MONDO_0005098",
+              "name": "stroke disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.24945098624474066,
+            "disease": {
+              "id": "MONDO_0006640",
+              "name": "adrenal gland hyperfunction",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.24945098624474066,
+            "disease": {
+              "id": "EFO_0004329",
+              "name": "alcohol drinking",
+              "therapeuticAreas": [
+                {
+                  "id": "GO_0008150"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.2374429346951166,
+            "disease": {
+              "id": "MONDO_0006664",
+              "name": "atrial septal defect",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.23516594060506704,
+            "disease": {
+              "id": "MONDO_0005046",
+              "name": "immune system disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005046"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.22982852459331785,
+            "disease": {
+              "id": "EFO_0009888",
+              "name": "trauma complication",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000009"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.22653543579618543,
+            "disease": {
+              "id": "MONDO_0005151",
+              "name": "endocrine system disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.18693305316862416,
+            "disease": {
+              "id": "MONDO_0005154",
+              "name": "liver disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "MONDO_0002515"
+                },
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.11468458030681805,
+            "disease": {
+              "id": "MONDO_0011849",
+              "name": "psoriatic arthritis",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000006"
+                },
+                {
+                  "id": "MONDO_0005046"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "version": "1.2",
+  "dbname": "human_db",
+  "dbtype": "Protein",
+  "db-version": 5,
+  "description": "data\\blast\\human_swissprot.fasta",
+  "number-of-letters": 11418104,
+  "number-of-sequences": 20431,
+  "last-updated": "2026-07-21T17:22:00",
+  "number-of-volumes": 1,
+  "bytes-total": 16249371,
+  "bytes-to-cache": 11602100,
+  "files": [
+    "human_db.pdb",
+    "human_db.phr",
+    "human_db.pin",
+    "human_db.pot",
+    "human_db.psq",
+    "human_db.ptf",
+    "human_db.pto"
+  ]
+}

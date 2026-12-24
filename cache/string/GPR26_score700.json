@@ -1,0 +1,32 @@
+[
+  {
+    "stringId_A": "9606.ENSP00000284674",
+    "stringId_B": "9606.ENSP00000360268",
+    "preferredName_A": "GPR26",
+    "preferredName_B": "ALDH18A1",
+    "ncbiTaxonId": 9606,
+    "score": 0.732,
+    "nscore": 0,
+    "fscore": 0,
+    "pscore": 0,
+    "ascore": 0,
+    "escore": 0,
+    "dscore": 0,
+    "tscore": 0.732
+  },
+  {
+    "stringId_A": "9606.ENSP00000284674",
+    "stringId_B": "9606.ENSP00000331358",
+    "preferredName_A": "GPR26",
+    "preferredName_B": "GAST",
+    "ncbiTaxonId": 9606,
+    "score": 0.709,
+    "nscore": 0,
+    "fscore": 0,
+    "pscore": 0,
+    "ascore": 0.047,
+    "escore": 0.134,
+    "dscore": 0,
+    "tscore": 0.676
+  }
+]

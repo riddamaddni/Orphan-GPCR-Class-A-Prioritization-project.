@@ -1,0 +1,21 @@
+{
+  "gene": "GPR22",
+  "partners": [
+    {
+      "gene": "GPR20",
+      "string_score": 0.974
+    },
+    {
+      "gene": "LPAR4",
+      "string_score": 0.864
+    },
+    {
+      "gene": "GPR1",
+      "string_score": 0.816
+    },
+    {
+      "gene": "DUS4L",
+      "string_score": 0.732
+    }
+  ]
+}

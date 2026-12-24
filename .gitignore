@@ -1,0 +1,5 @@
+venv/
+data/biogrid_api_key.txt
+~$*.docx
+__pycache__/
+*.py[cod]

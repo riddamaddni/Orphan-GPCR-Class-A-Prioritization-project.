@@ -1,0 +1,17 @@
+[
+  {
+    "stringId_A": "9606.ENSP00000378548",
+    "stringId_B": "9606.ENSP00000442658",
+    "preferredName_A": "GPR135",
+    "preferredName_B": "PTAFR",
+    "ncbiTaxonId": 9606,
+    "score": 0.861,
+    "nscore": 0,
+    "fscore": 0,
+    "pscore": 0,
+    "ascore": 0,
+    "escore": 0,
+    "dscore": 0,
+    "tscore": 0.861
+  }
+]

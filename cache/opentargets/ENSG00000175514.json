@@ -1,0 +1,383 @@
+{
+  "data": {
+    "target": {
+      "associatedDiseases": {
+        "count": 22,
+        "rows": [
+          {
+            "score": 0.116579806428236,
+            "disease": {
+              "id": "EFO_0003924",
+              "name": "hair color",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.09239496367117545,
+            "disease": {
+              "id": "EFO_0003907",
+              "name": "deep vein thrombosis",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06590515082104663,
+            "disease": {
+              "id": "MONDO_0019588",
+              "name": "hearing loss, autosomal recessive",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0021205"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.057988935312188794,
+            "disease": {
+              "id": "EFO_0001063",
+              "name": "deafness",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0021205"
+                },
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04896009124935586,
+            "disease": {
+              "id": "MONDO_0019587",
+              "name": "autosomal dominant nonsyndromic hearing loss",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0021205"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.045986326843371735,
+            "disease": {
+              "id": "MONDO_0005015",
+              "name": "diabetes mellitus",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04513309185409579,
+            "disease": {
+              "id": "MONDO_0013978",
+              "name": "autosomal recessive nonsyndromic hearing loss 70",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0021205"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.045062377206659975,
+            "disease": {
+              "id": "MONDO_0005148",
+              "name": "type 2 diabetes mellitus",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04444567332438224,
+            "disease": {
+              "id": "MONDO_0007972",
+              "name": "Meniere disease",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0021205"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04399478590166691,
+            "disease": {
+              "id": "MONDO_0010378",
+              "name": "X-linked hereditary sensory and autonomic neuropathy with hearing loss",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0021205"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04399478590166691,
+            "disease": {
+              "id": "Orphanet_139583",
+              "name": "X-linked hereditary sensory and autonomic neuropathy with deafness",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04269386481317675,
+            "disease": {
+              "id": "MONDO_0010817",
+              "name": "autosomal dominant nonsyndromic hearing loss 2A",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0021205"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04257559925967765,
+            "disease": {
+              "id": "MONDO_0859235",
+              "name": "auditory neuropathy, autosomal dominant 3",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0021205"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.042072970657306454,
+            "disease": {
+              "id": "Orphanet_87884",
+              "name": "Non-syndromic genetic deafness",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03968548479604327,
+            "disease": {
+              "id": "MONDO_0859524",
+              "name": "hearing loss, autosomal dominant 86",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0021205"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03954504445126309,
+            "disease": {
+              "id": "MONDO_0012977",
+              "name": "autosomal recessive nonsyndromic hearing loss 1B",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0021205"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03949330327160724,
+            "disease": {
+              "id": "MONDO_0014470",
+              "name": "autosomal dominant nonsyndromic hearing loss 65",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0021205"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03910154862564145,
+            "disease": {
+              "id": "MONDO_0012662",
+              "name": "Usher syndrome type 2D",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03713538379871884,
+            "disease": {
+              "id": "MONDO_0033201",
+              "name": "hearing loss, autosomal recessive 57",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0021205"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03443745085952052,
+            "disease": {
+              "id": "MONDO_0014293",
+              "name": "autosomal dominant nonsyndromic hearing loss 58",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0021205"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03288521546984476,
+            "disease": {
+              "id": "MONDO_0957279",
+              "name": "auditory neuropathy, autosomal dominant 2",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0021205"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.007391597093694037,
+            "disease": {
+              "id": "MONDO_0016293",
+              "name": "congenital stationary night blindness",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0024458"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

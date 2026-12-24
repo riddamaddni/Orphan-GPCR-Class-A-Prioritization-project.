@@ -1,0 +1,368 @@
+{
+  "data": {
+    "target": {
+      "associatedDiseases": {
+        "count": 34,
+        "rows": [
+          {
+            "score": 0.2943905292984832,
+            "disease": {
+              "id": "MONDO_0005559",
+              "name": "neurodegenerative disease",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.26609749537298527,
+            "disease": {
+              "id": "Orphanet_168778",
+              "name": "Rare pervasive developmental disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0253714531839547,
+            "disease": {
+              "id": "MONDO_0002342",
+              "name": "chondromalacia",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000006"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.019218152443604492,
+            "disease": {
+              "id": "MONDO_0004975",
+              "name": "Alzheimer disease",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002025"
+                },
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.008315546730405791,
+            "disease": {
+              "id": "MONDO_0018874",
+              "name": "acute myeloid leukemia",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005570"
+                },
+                {
+                  "id": "MONDO_0005046"
+                },
+                {
+                  "id": "MONDO_0045024"
+                },
+                {
+                  "id": "OTAR_0000006"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0073915970936940375,
+            "disease": {
+              "id": "MONDO_0008006",
+              "name": "Mobius syndrome",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0024458"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0073915970936940375,
+            "disease": {
+              "id": "MONDO_0005016",
+              "name": "diabetic kidney disease",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "MONDO_0002118"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0073915970936940375,
+            "disease": {
+              "id": "MONDO_0004992",
+              "name": "cancer",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0073915970936940375,
+            "disease": {
+              "id": "MONDO_0005010",
+              "name": "coronary artery disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.006652437384324632,
+            "disease": {
+              "id": "MONDO_0005098",
+              "name": "stroke disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.006652437384324632,
+            "disease": {
+              "id": "HP_0001297",
+              "name": "Stroke",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.004434958256216422,
+            "disease": {
+              "id": "MONDO_0005090",
+              "name": "schizophrenia",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002025"
+                },
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.00406537840153172,
+            "disease": {
+              "id": "MONDO_0007254",
+              "name": "breast cancer",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000017"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0036957985468470188,
+            "disease": {
+              "id": "HP_0002352",
+              "name": "Leukoencephalopathy",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0036957985468470188,
+            "disease": {
+              "id": "MONDO_0007959",
+              "name": "medulloblastoma",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                },
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0036957985468470188,
+            "disease": {
+              "id": "MONDO_0005071",
+              "name": "nervous system disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0036957985468470188,
+            "disease": {
+              "id": "MONDO_0018905",
+              "name": "diffuse large B-cell lymphoma",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005570"
+                },
+                {
+                  "id": "MONDO_0005046"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0036957985468470188,
+            "disease": {
+              "id": "MONDO_0004989",
+              "name": "breast carcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000017"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0036957985468470188,
+            "disease": {
+              "id": "MONDO_0000437",
+              "name": "cerebellar ataxia",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0036957985468470188,
+            "disease": {
+              "id": "MONDO_0007395",
+              "name": "craniofacial-deafness-hand syndrome",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0036957985468470188,
+            "disease": {
+              "id": "MONDO_0005027",
+              "name": "epilepsy",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.002771848910135263,
+            "disease": {
+              "id": "MONDO_0002025",
+              "name": "psychiatric disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002025"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.002768214965167093,
+            "disease": {
+              "id": "MONDO_0019434",
+              "name": "systemic-onset juvenile idiopathic arthritis",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000006"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.002535794120985796,
+            "disease": {
+              "id": "MONDO_0005101",
+              "name": "ulcerative colitis",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005046"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0022174791281082107,
+            "disease": {
+              "id": "MONDO_0005070",
+              "name": "neoplasm",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

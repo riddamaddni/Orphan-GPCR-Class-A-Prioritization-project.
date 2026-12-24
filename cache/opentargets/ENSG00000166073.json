@@ -1,0 +1,386 @@
+{
+  "data": {
+    "target": {
+      "associatedDiseases": {
+        "count": 108,
+        "rows": [
+          {
+            "score": 0.2755022085720566,
+            "disease": {
+              "id": "MONDO_0005148",
+              "name": "type 2 diabetes mellitus",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.25297354775929237,
+            "disease": {
+              "id": "MONDO_0700226",
+              "name": "food allergy",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005046"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.24606202864985371,
+            "disease": {
+              "id": "MONDO_0005015",
+              "name": "diabetes mellitus",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.10303781188396464,
+            "disease": {
+              "id": "MONDO_0001056",
+              "name": "gastric cancer",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0010282"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0925019487728931,
+            "disease": {
+              "id": "MONDO_0005070",
+              "name": "neoplasm",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.07944774750226104,
+            "disease": {
+              "id": "MONDO_0005036",
+              "name": "gastric adenocarcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0010282"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.07667385794145422,
+            "disease": {
+              "id": "MONDO_0007254",
+              "name": "breast cancer",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000017"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.07667385794145422,
+            "disease": {
+              "id": "MONDO_0004989",
+              "name": "breast carcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000017"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.076654557660154,
+            "disease": {
+              "id": "MONDO_0024331",
+              "name": "colorectal carcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0010282"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.07525056485663512,
+            "disease": {
+              "id": "MONDO_0019086",
+              "name": "carcinoma of esophagus",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0010282"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.06350195953817844,
+            "disease": {
+              "id": "HP_0001537",
+              "name": "Umbilical hernia",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.055436978202705274,
+            "disease": {
+              "id": "MONDO_0008964",
+              "name": "congenital secretory chloride diarrhea 1",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04759634158556932,
+            "disease": {
+              "id": "MONDO_0009563",
+              "name": "maple syrup urine disease",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04423870860575881,
+            "disease": {
+              "id": "Orphanet_2224",
+              "name": "Hypertryptophanemia",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.041975031995815,
+            "disease": {
+              "id": "MONDO_0011601",
+              "name": "neonatal intrahepatic cholestasis due to citrin deficiency",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04165164962296589,
+            "disease": {
+              "id": "MONDO_0009064",
+              "name": "ocular cystinosis",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0024458"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.041548167263654186,
+            "disease": {
+              "id": "MONDO_0005090",
+              "name": "schizophrenia",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002025"
+                },
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04064639241822351,
+            "disease": {
+              "id": "MONDO_0010008",
+              "name": "sarcosinemia",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.039833316737917165,
+            "disease": {
+              "id": "MONDO_0014057",
+              "name": "maple syrup urine disease, mild variant",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03913850661110992,
+            "disease": {
+              "id": "MONDO_0008877",
+              "name": "blue diaper syndrome",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0377932359400576,
+            "disease": {
+              "id": "MONDO_0009345",
+              "name": "histidinemia",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03760844601271526,
+            "disease": {
+              "id": "MONDO_0011610",
+              "name": "dimethylglycine dehydrogenase deficiency",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.036854503109158464,
+            "disease": {
+              "id": "MONDO_0018106",
+              "name": "hereditary xanthinuria",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.036854503109158464,
+            "disease": {
+              "id": "MONDO_0011346",
+              "name": "xanthinuria type II",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.036824936720783685,
+            "disease": {
+              "id": "Orphanet_280183",
+              "name": "Methylmalonic aciduria due to transcobalamin receptor defect",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

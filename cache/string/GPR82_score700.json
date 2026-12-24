@@ -1,0 +1,17 @@
+[
+  {
+    "stringId_A": "9606.ENSP00000303549",
+    "stringId_B": "9606.ENSP00000404232",
+    "preferredName_A": "GPR82",
+    "preferredName_B": "EFHC2",
+    "ncbiTaxonId": 9606,
+    "score": 0.888,
+    "nscore": 0,
+    "fscore": 0,
+    "pscore": 0,
+    "ascore": 0.042,
+    "escore": 0,
+    "dscore": 0,
+    "tscore": 0.888
+  }
+]

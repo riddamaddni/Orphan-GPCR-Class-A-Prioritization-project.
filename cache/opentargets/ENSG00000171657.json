@@ -1,0 +1,434 @@
+{
+  "data": {
+    "target": {
+      "associatedDiseases": {
+        "count": 38,
+        "rows": [
+          {
+            "score": 0.11087395640541053,
+            "disease": {
+              "id": "MONDO_0008315",
+              "name": "prostate cancer",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000017"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.11087395640541053,
+            "disease": {
+              "id": "Orphanet_1331",
+              "name": "Familial prostate cancer",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002118"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0045024"
+                },
+                {
+                  "id": "OTAR_0000017"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.07765283391208568,
+            "disease": {
+              "id": "EFO_0000195",
+              "name": "metabolic syndrome",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000020"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.051547150232148786,
+            "disease": {
+              "id": "MONDO_0958023",
+              "name": "lipodystrophy, congenital generalized, type 5",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04448078341057729,
+            "disease": {
+              "id": "MONDO_0017935",
+              "name": "hyperinsulinism due to HNF1A deficiency",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04372314470847364,
+            "disease": {
+              "id": "MONDO_0002714",
+              "name": "central nervous system cancer",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.043599335457154276,
+            "disease": {
+              "id": "MONDO_0019115",
+              "name": "obesity due to melanocortin 4 receptor deficiency",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.039606025127286074,
+            "disease": {
+              "id": "MONDO_0011448",
+              "name": "PPARG-related familial partial lipodystrophy",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03872949909644386,
+            "disease": {
+              "id": "MONDO_0100096",
+              "name": "COVID-19",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005550"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03872949909644386,
+            "disease": {
+              "id": "MONDO_0005091",
+              "name": "severe acute respiratory syndrome",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000010"
+                },
+                {
+                  "id": "MONDO_0005550"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03292217345531324,
+            "disease": {
+              "id": "MONDO_0012381",
+              "name": "hyperinsulinism due to INSR deficiency",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "EFO_0010282"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03232345409072402,
+            "disease": {
+              "id": "Orphanet_552",
+              "name": "MODY",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "EFO_0000651"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.031658210352291556,
+            "disease": {
+              "id": "MONDO_0017994",
+              "name": "severe early-onset obesity-insulin resistance syndrome due to SH2B1 deficiency",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0073915970936940375,
+            "disease": {
+              "id": "MONDO_0011996",
+              "name": "chronic myelogenous leukemia, BCR-ABL1 positive",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000006"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0005570"
+                },
+                {
+                  "id": "MONDO_0005046"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.006134516564907397,
+            "disease": {
+              "id": "HP_0100806",
+              "name": "Sepsis",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.00565231199051934,
+            "disease": {
+              "id": "MONDO_0005373",
+              "name": "meningococcal infection",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005550"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.005543697820270526,
+            "disease": {
+              "id": "MONDO_0006861",
+              "name": "myeloid sarcoma",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                },
+                {
+                  "id": "MONDO_0005570"
+                },
+                {
+                  "id": "MONDO_0005046"
+                },
+                {
+                  "id": "OTAR_0000006"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.00406537840153172,
+            "disease": {
+              "id": "MONDO_0005311",
+              "name": "atherosclerosis",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0036957985468470188,
+            "disease": {
+              "id": "HP_0000855",
+              "name": "Insulin resistance",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0036957985468470188,
+            "disease": {
+              "id": "MONDO_0018830",
+              "name": "Kimura disease",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005046"
+                },
+                {
+                  "id": "MONDO_0005570"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0036957985468470188,
+            "disease": {
+              "id": "MONDO_0016333",
+              "name": "familial dilated cardiomyopathy",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0004995"
+                },
+                {
+                  "id": "OTAR_0000006"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0036957985468470188,
+            "disease": {
+              "id": "MONDO_0007698",
+              "name": "hand-foot-genital syndrome",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000017"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "OTAR_0000006"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0029566388374776143,
+            "disease": {
+              "id": "MONDO_0002334",
+              "name": "hematopoietic and lymphoid system neoplasm",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005570"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0025870589827929123,
+            "disease": {
+              "id": "MONDO_0005015",
+              "name": "diabetes mellitus",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                },
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0022174791281082107,
+            "disease": {
+              "id": "MONDO_0011122",
+              "name": "obesity disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

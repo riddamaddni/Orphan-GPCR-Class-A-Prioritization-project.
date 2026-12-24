@@ -1,0 +1,9 @@
+{
+  "gene": "GPR141",
+  "partners": [
+    {
+      "gene": "RHO",
+      "string_score": 0.714
+    }
+  ]
+}

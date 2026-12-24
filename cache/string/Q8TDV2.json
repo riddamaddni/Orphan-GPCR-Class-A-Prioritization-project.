@@ -1,0 +1,9 @@
+{
+  "gene": "GPR148",
+  "partners": [
+    {
+      "gene": "CDH17",
+      "string_score": 0.717
+    }
+  ]
+}

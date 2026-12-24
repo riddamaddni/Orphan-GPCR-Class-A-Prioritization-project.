@@ -1,0 +1,380 @@
+{
+  "data": {
+    "target": {
+      "associatedDiseases": {
+        "count": 67,
+        "rows": [
+          {
+            "score": 0.2721702171331883,
+            "disease": {
+              "id": "MONDO_0002462",
+              "name": "glomerulonephritis",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002118"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.24402719579457338,
+            "disease": {
+              "id": "HP_0001744",
+              "name": "Splenomegaly",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.23979992030455696,
+            "disease": {
+              "id": "MONDO_0004975",
+              "name": "Alzheimer disease",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002025"
+                },
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.23847590812617472,
+            "disease": {
+              "id": "MONDO_0005609",
+              "name": "herpes zoster",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005550"
+                },
+                {
+                  "id": "MONDO_0002051"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.1704866309446489,
+            "disease": {
+              "id": "MONDO_0020547",
+              "name": "chronic graft versus host disease",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005046"
+                },
+                {
+                  "id": "OTAR_0000009"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.14194660880797977,
+            "disease": {
+              "id": "MONDO_0005557",
+              "name": "calcium metabolic disease",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000020"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.14194660880797977,
+            "disease": {
+              "id": "MONDO_0002319",
+              "name": "phosphorus metabolism disease",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000020"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.12121441828615177,
+            "disease": {
+              "id": "MONDO_0001165",
+              "name": "tongue disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.07767336612623484,
+            "disease": {
+              "id": "MONDO_0004992",
+              "name": "cancer",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.07555854806887236,
+            "disease": {
+              "id": "MONDO_0004989",
+              "name": "breast carcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000017"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.07555854806887236,
+            "disease": {
+              "id": "MONDO_0007254",
+              "name": "breast cancer",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000017"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.053958658783966454,
+            "disease": {
+              "id": "MONDO_0005070",
+              "name": "neoplasm",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04315714109604515,
+            "disease": {
+              "id": "MONDO_0005083",
+              "name": "psoriasis",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005046"
+                },
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0403872468215877,
+            "disease": {
+              "id": "MONDO_0007179",
+              "name": "autoimmune disease",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005046"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0399146243059478,
+            "disease": {
+              "id": "MONDO_0005061",
+              "name": "lung adenocarcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                },
+                {
+                  "id": "OTAR_0000010"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03852295667032877,
+            "disease": {
+              "id": "MONDO_0005420",
+              "name": "hypothyroidism",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.035843976601070374,
+            "disease": {
+              "id": "EFO_1001494",
+              "name": "psoriasis vulgaris",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005046"
+                },
+                {
+                  "id": "MONDO_0002051"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03438646027087078,
+            "disease": {
+              "id": "MONDO_0005388",
+              "name": "primary biliary cholangitis",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002515"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "EFO_0010282"
+                },
+                {
+                  "id": "MONDO_0005151"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03260514987940433,
+            "disease": {
+              "id": "MONDO_0008383",
+              "name": "rheumatoid arthritis",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000006"
+                },
+                {
+                  "id": "MONDO_0005046"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.032267169471980404,
+            "disease": {
+              "id": "MONDO_0005090",
+              "name": "schizophrenia",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002025"
+                },
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03223557002471962,
+            "disease": {
+              "id": "MONDO_0005130",
+              "name": "celiac disease",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "EFO_0010282"
+                },
+                {
+                  "id": "MONDO_0005046"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.031977672742961503,
+            "disease": {
+              "id": "MONDO_0009718",
+              "name": "myxedema",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03098335475885199,
+            "disease": {
+              "id": "GO_0007608",
+              "name": "sensory perception of smell",
+              "therapeuticAreas": [
+                {
+                  "id": "GO_0008150"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03053546435344592,
+            "disease": {
+              "id": "MONDO_0005011",
+              "name": "Crohn disease",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005046"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.02931545309634558,
+            "disease": {
+              "id": "MONDO_0005301",
+              "name": "multiple sclerosis",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0005046"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "count": 8,
+  "partners": [
+    "ARRB1",
+    "ARRB2",
+    "GNA12",
+    "GNA13",
+    "GNB1",
+    "GNAQ",
+    "GNA11",
+    "GNAS"
+  ],
+  "hit_details": [
+    {
+      "partner": "ARRB1",
+      "score": 0.256
+    },
+    {
+      "partner": "ARRB2",
+      "score": 0.239
+    },
+    {
+      "partner": "GNA12",
+      "score": 0.192
+    },
+    {
+      "partner": "GNA13",
+      "score": 0.181
+    },
+    {
+      "partner": "GNB1",
+      "score": 0.166
+    },
+    {
+      "partner": "GNAQ",
+      "score": 0.164
+    },
+    {
+      "partner": "GNA11",
+      "score": 0.158
+    },
+    {
+      "partner": "GNAS",
+      "score": 0.15
+    }
+  ]
+}

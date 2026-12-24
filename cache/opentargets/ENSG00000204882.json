@@ -1,0 +1,374 @@
+{
+  "data": {
+    "target": {
+      "associatedDiseases": {
+        "count": 35,
+        "rows": [
+          {
+            "score": 0.5030392466541774,
+            "disease": {
+              "id": "MONDO_0005559",
+              "name": "neurodegenerative disease",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.32802207460735255,
+            "disease": {
+              "id": "EFO_0006834",
+              "name": "septic shock",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.31889820635646177,
+            "disease": {
+              "id": "MONDO_0005044",
+              "name": "hypertensive disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.29713650238747863,
+            "disease": {
+              "id": "MONDO_0001134",
+              "name": "essential hypertension",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.2835669508963956,
+            "disease": {
+              "id": "EFO_0009959",
+              "name": "diverticular disease",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.2778387241445355,
+            "disease": {
+              "id": "MONDO_0024881",
+              "name": "secondary malignant neoplasm",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.2701278945280834,
+            "disease": {
+              "id": "EFO_0009888",
+              "name": "trauma complication",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000009"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.12891001634935845,
+            "disease": {
+              "id": "GO_0009410",
+              "name": "response to xenobiotic stimulus",
+              "therapeuticAreas": [
+                {
+                  "id": "GO_0008150"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0729551968437823,
+            "disease": {
+              "id": "MONDO_0005098",
+              "name": "stroke disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0729551968437823,
+            "disease": {
+              "id": "EFO_0004329",
+              "name": "alcohol drinking",
+              "therapeuticAreas": [
+                {
+                  "id": "GO_0008150"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.043114656750442175,
+            "disease": {
+              "id": "MONDO_0006999",
+              "name": "tooth disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0010282"
+                },
+                {
+                  "id": "OTAR_0000006"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03770198075745229,
+            "disease": {
+              "id": "MONDO_0011719",
+              "name": "gastrointestinal stromal tumor",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "EFO_0010282"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.034011031053745144,
+            "disease": {
+              "id": "MONDO_0021178",
+              "name": "injury",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000009"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03000249260330409,
+            "disease": {
+              "id": "MONDO_0008608",
+              "name": "Down syndrome",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.009393487973236171,
+            "disease": {
+              "id": "MONDO_0005070",
+              "name": "neoplasm",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0073915970936940375,
+            "disease": {
+              "id": "MONDO_0007256",
+              "name": "hepatocellular carcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002515"
+                },
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "EFO_0010282"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0073915970936940375,
+            "disease": {
+              "id": "MONDO_0005081",
+              "name": "preeclampsia",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "OTAR_0000014"
+                },
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0073915970936940375,
+            "disease": {
+              "id": "MONDO_0002345",
+              "name": "cervicitis",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000017"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0073915970936940375,
+            "disease": {
+              "id": "MONDO_0024475",
+              "name": "squamous cell intraepithelial neoplasia",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0046572754870823725,
+            "disease": {
+              "id": "MONDO_0008840",
+              "name": "ataxia telangiectasia",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005046"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "OTAR_0000017"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0044349582562164215,
+            "disease": {
+              "id": "MONDO_0004975",
+              "name": "Alzheimer disease",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002025"
+                },
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0036957985468470188,
+            "disease": {
+              "id": "MONDO_0005265",
+              "name": "inflammatory bowel disease",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005046"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0036957985468470188,
+            "disease": {
+              "id": "MONDO_0003155",
+              "name": "cavernous hemangioma",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005570"
+                },
+                {
+                  "id": "MONDO_0004995"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0029566388374776143,
+            "disease": {
+              "id": "MONDO_0005531",
+              "name": "morphine dependence",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002025"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0029566388374776143,
+            "disease": {
+              "id": "MONDO_0005020",
+              "name": "intestinal disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

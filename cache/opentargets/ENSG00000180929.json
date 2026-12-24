@@ -1,0 +1,191 @@
+{
+  "data": {
+    "target": {
+      "associatedDiseases": {
+        "count": 13,
+        "rows": [
+          {
+            "score": 0.09632262152219469,
+            "disease": {
+              "id": "MONDO_0005071",
+              "name": "nervous system disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.09632262152219469,
+            "disease": {
+              "id": "EFO_0009518",
+              "name": "complication",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000009"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.09632262152219469,
+            "disease": {
+              "id": "MONDO_0005609",
+              "name": "herpes zoster",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005550"
+                },
+                {
+                  "id": "MONDO_0002051"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.05299892365128112,
+            "disease": {
+              "id": "HP_0000924",
+              "name": "Abnormality of the skeletal system",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04767580125432653,
+            "disease": {
+              "id": "MONDO_0002108",
+              "name": "thyroid cancer",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.04767580125432653,
+            "disease": {
+              "id": "MONDO_0015075",
+              "name": "thyroid gland carcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.01606030507770256,
+            "disease": {
+              "id": "MONDO_0018177",
+              "name": "glioblastoma",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.015152774042072777,
+            "disease": {
+              "id": "MONDO_0004992",
+              "name": "cancer",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0022174791281082107,
+            "disease": {
+              "id": "MONDO_0005559",
+              "name": "neurodegenerative disease",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0022174791281082107,
+            "disease": {
+              "id": "MONDO_0002025",
+              "name": "psychiatric disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002025"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0022174791281082107,
+            "disease": {
+              "id": "MONDO_0005070",
+              "name": "neoplasm",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0014783194187388072,
+            "disease": {
+              "id": "MONDO_0005314",
+              "name": "relapsing-remitting multiple sclerosis",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0005046"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0014783194187388072,
+            "disease": {
+              "id": "MONDO_0006861",
+              "name": "myeloid sarcoma",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                },
+                {
+                  "id": "MONDO_0005570"
+                },
+                {
+                  "id": "MONDO_0005046"
+                },
+                {
+                  "id": "OTAR_0000006"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

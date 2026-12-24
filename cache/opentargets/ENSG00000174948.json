@@ -1,0 +1,356 @@
+{
+  "data": {
+    "target": {
+      "associatedDiseases": {
+        "count": 54,
+        "rows": [
+          {
+            "score": 0.3079210380836923,
+            "disease": {
+              "id": "MONDO_0005277",
+              "name": "migraine disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.30657836680168954,
+            "disease": {
+              "id": "HP_0002315",
+              "name": "Headache",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.2943526532459737,
+            "disease": {
+              "id": "MONDO_0004643",
+              "name": "myeloid leukemia",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005570"
+                },
+                {
+                  "id": "MONDO_0005046"
+                },
+                {
+                  "id": "MONDO_0045024"
+                },
+                {
+                  "id": "OTAR_0000006"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.2943526532459737,
+            "disease": {
+              "id": "MONDO_0005328",
+              "name": "eye disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0024458"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.2676672253379242,
+            "disease": {
+              "id": "MONDO_0005130",
+              "name": "celiac disease",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "EFO_0010282"
+                },
+                {
+                  "id": "MONDO_0005046"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.2675015476660695,
+            "disease": {
+              "id": "MONDO_0004846",
+              "name": "placental abruption",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000014"
+                },
+                {
+                  "id": "OTAR_0000017"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.26716612252447747,
+            "disease": {
+              "id": "EFO_0005670",
+              "name": "smoking initiation",
+              "therapeuticAreas": [
+                {
+                  "id": "GO_0008150"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.21014506553817672,
+            "disease": {
+              "id": "MONDO_0005918",
+              "name": "placenta praevia",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000014"
+                },
+                {
+                  "id": "OTAR_0000017"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.21014506553817672,
+            "disease": {
+              "id": "EFO_0004329",
+              "name": "alcohol drinking",
+              "therapeuticAreas": [
+                {
+                  "id": "GO_0008150"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.21014506553817672,
+            "disease": {
+              "id": "MONDO_0005098",
+              "name": "stroke disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.20927233345420648,
+            "disease": {
+              "id": "MONDO_0000922",
+              "name": "pelvic inflammatory disease",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000017"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.20758837334953134,
+            "disease": {
+              "id": "MONDO_0018076",
+              "name": "tuberculosis",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005550"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.20758837334953134,
+            "disease": {
+              "id": "MONDO_0008475",
+              "name": "spondylolisthesis",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "OTAR_0000006"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.18954259215088465,
+            "disease": {
+              "id": "MONDO_0021146",
+              "name": "headache disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.11087395640541053,
+            "disease": {
+              "id": "MONDO_0005045",
+              "name": "hypertrophic cardiomyopathy",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0004995"
+                },
+                {
+                  "id": "OTAR_0000006"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.09087075750520339,
+            "disease": {
+              "id": "MONDO_0005010",
+              "name": "coronary artery disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.08644767171532643,
+            "disease": {
+              "id": "MONDO_0024644",
+              "name": "myocardial ischemia",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.038332556123664034,
+            "disease": {
+              "id": "MONDO_0005068",
+              "name": "myocardial infarction",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0349085536589178,
+            "disease": {
+              "id": "EFO_0022599",
+              "name": "DNA methylation",
+              "therapeuticAreas": [
+                {
+                  "id": "GO_0008150"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03404569621355473,
+            "disease": {
+              "id": "MONDO_0002714",
+              "name": "central nervous system cancer",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03361313534073029,
+            "disease": {
+              "id": "MONDO_0005836",
+              "name": "male reproductive organ cancer",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000017"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.030975132555551926,
+            "disease": {
+              "id": "MONDO_0004995",
+              "name": "cardiovascular disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.026950342011495276,
+            "disease": {
+              "id": "MONDO_0005159",
+              "name": "prostate carcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                },
+                {
+                  "id": "OTAR_0000017"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.02679035324520584,
+            "disease": {
+              "id": "MONDO_0004298",
+              "name": "stomach disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.026650705207576012,
+            "disease": {
+              "id": "MONDO_0005084",
+              "name": "mental disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002025"
+                },
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

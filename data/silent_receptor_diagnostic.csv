@@ -1,0 +1,7 @@
+Gene,UniProt_ID,Symbol_resolved,StringId_by_symbol,UniProt_resolved,StringId_by_uniprot,Diagnosis,Recovered_partners_score700,Note
+GPR150,Q8NGU9,True,9606.ENSP00000369344,,,GENUINE_SILENCE,,"Gene symbol resolved to a STRING ID; zero partners is real, not a lookup failure."
+GPR176,Q14439,True,9606.ENSP00000453076,,,GENUINE_SILENCE,,"Gene symbol resolved to a STRING ID; zero partners is real, not a lookup failure."
+GPR153,Q6NV75,True,9606.ENSP00000367125,,,GENUINE_SILENCE,,"Gene symbol resolved to a STRING ID; zero partners is real, not a lookup failure."
+GPR45,Q9Y5Y3,True,9606.ENSP00000258456,,,GENUINE_SILENCE,,"Gene symbol resolved to a STRING ID; zero partners is real, not a lookup failure."
+GPR33,Q49SQ1,True,9606.ENSP00000421557,,,GENUINE_SILENCE,,"Gene symbol resolved to a STRING ID; zero partners is real, not a lookup failure."
+GPR149,Q86SP6,True,9606.ENSP00000374390,,,GENUINE_SILENCE,,"Gene symbol resolved to a STRING ID; zero partners is real, not a lookup failure."

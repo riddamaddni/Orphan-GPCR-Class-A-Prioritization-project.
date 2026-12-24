@@ -1,0 +1,17 @@
+[
+  {
+    "stringId_A": "9606.ENSP00000310255",
+    "stringId_B": "9606.ENSP00000371398",
+    "preferredName_A": "GPR152",
+    "preferredName_B": "GLIS3",
+    "ncbiTaxonId": 9606,
+    "score": 0.802,
+    "nscore": 0,
+    "fscore": 0,
+    "pscore": 0,
+    "ascore": 0,
+    "escore": 0.095,
+    "dscore": 0,
+    "tscore": 0.791
+  }
+]

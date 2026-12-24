@@ -1,0 +1,9 @@
+{
+  "gene": "GPR62",
+  "partners": [
+    {
+      "gene": "GPER1",
+      "string_score": 0.909
+    }
+  ]
+}

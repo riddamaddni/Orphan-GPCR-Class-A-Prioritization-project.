@@ -1,0 +1,32 @@
+[
+  {
+    "stringId_A": "9606.ENSP00000371927",
+    "stringId_B": "9606.ENSP00000363553",
+    "preferredName_A": "GPR78",
+    "preferredName_B": "LPAR1",
+    "ncbiTaxonId": 9606,
+    "score": 0.81,
+    "nscore": 0,
+    "fscore": 0,
+    "pscore": 0,
+    "ascore": 0,
+    "escore": 0,
+    "dscore": 0,
+    "tscore": 0.81
+  },
+  {
+    "stringId_A": "9606.ENSP00000371927",
+    "stringId_B": "9606.ENSP00000356919",
+    "preferredName_A": "GPR78",
+    "preferredName_B": "ATF6",
+    "ncbiTaxonId": 9606,
+    "score": 0.735,
+    "nscore": 0,
+    "fscore": 0,
+    "pscore": 0,
+    "ascore": 0,
+    "escore": 0,
+    "dscore": 0,
+    "tscore": 0.735
+  }
+]

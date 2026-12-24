@@ -1,0 +1,377 @@
+{
+  "data": {
+    "target": {
+      "associatedDiseases": {
+        "count": 96,
+        "rows": [
+          {
+            "score": 0.30045508111627506,
+            "disease": {
+              "id": "MONDO_0007915",
+              "name": "systemic lupus erythematosus",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005046"
+                },
+                {
+                  "id": "MONDO_0002118"
+                },
+                {
+                  "id": "OTAR_0000006"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.2876570151608903,
+            "disease": {
+              "id": "MONDO_0005393",
+              "name": "gout",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000020"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.2864859266897907,
+            "disease": {
+              "id": "MONDO_0005154",
+              "name": "liver disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "MONDO_0002515"
+                },
+                {
+                  "id": "EFO_0010282"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.27221315102262383,
+            "disease": {
+              "id": "EFO_0009632",
+              "name": "amputation",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0002571"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.25396181121688743,
+            "disease": {
+              "id": "HP_0000924",
+              "name": "Abnormality of the skeletal system",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.2186984920098931,
+            "disease": {
+              "id": "MONDO_0000775",
+              "name": "drug allergy",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005046"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.10868389187641314,
+            "disease": {
+              "id": "MONDO_0005240",
+              "name": "kidney disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002118"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.10843608028626162,
+            "disease": {
+              "id": "MONDO_0004846",
+              "name": "placental abruption",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000014"
+                },
+                {
+                  "id": "OTAR_0000017"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.10397494297531132,
+            "disease": {
+              "id": "MONDO_0005298",
+              "name": "osteoporosis",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000006"
+                },
+                {
+                  "id": "OTAR_0000018"
+                },
+                {
+                  "id": "EFO_0000651"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.10397494297531132,
+            "disease": {
+              "id": "GO_0009410",
+              "name": "response to xenobiotic stimulus",
+              "therapeuticAreas": [
+                {
+                  "id": "GO_0008150"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.10397494297531132,
+            "disease": {
+              "id": "MONDO_0029000",
+              "name": "poisoning",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000009"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.07560707137102048,
+            "disease": {
+              "id": "MONDO_0008903",
+              "name": "lung cancer",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000010"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.07560707137102048,
+            "disease": {
+              "id": "MONDO_0005138",
+              "name": "lung carcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000010"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.056011267987709855,
+            "disease": {
+              "id": "MONDO_0004634",
+              "name": "vein disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0004995"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.056011267987709855,
+            "disease": {
+              "id": "MONDO_0005833",
+              "name": "lymphatic system disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005570"
+                },
+                {
+                  "id": "MONDO_0005046"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.03372169787428114,
+            "disease": {
+              "id": "MONDO_0005233",
+              "name": "non-small cell lung carcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "OTAR_0000010"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.0254459836393247,
+            "disease": {
+              "id": "MONDO_0005180",
+              "name": "Parkinson disease",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005071"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.025426683358024504,
+            "disease": {
+              "id": "MONDO_0005070",
+              "name": "neoplasm",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.019718727824560776,
+            "disease": {
+              "id": "MONDO_0001056",
+              "name": "gastric cancer",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0010282"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.017370253170180986,
+            "disease": {
+              "id": "MONDO_0004985",
+              "name": "bipolar disorder",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002025"
+                },
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.016102354410594936,
+            "disease": {
+              "id": "MONDO_0004992",
+              "name": "cancer",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.015468559495686702,
+            "disease": {
+              "id": "MONDO_0005090",
+              "name": "schizophrenia",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002025"
+                },
+                {
+                  "id": "MONDO_0005071"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.014011232234908143,
+            "disease": {
+              "id": "MONDO_0005580",
+              "name": "esophageal squamous cell carcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "EFO_0010282"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.013304874768649264,
+            "disease": {
+              "id": "MONDO_0017361",
+              "name": "congenital rubella syndrome",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0005550"
+                },
+                {
+                  "id": "OTAR_0000018"
+                }
+              ]
+            }
+          },
+          {
+            "score": 0.013099552627157762,
+            "disease": {
+              "id": "MONDO_0007256",
+              "name": "hepatocellular carcinoma",
+              "therapeuticAreas": [
+                {
+                  "id": "MONDO_0002515"
+                },
+                {
+                  "id": "MONDO_0005151"
+                },
+                {
+                  "id": "EFO_0010282"
+                },
+                {
+                  "id": "MONDO_0045024"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

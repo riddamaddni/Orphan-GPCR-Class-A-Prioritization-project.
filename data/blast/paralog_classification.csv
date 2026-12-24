@@ -1,0 +1,22 @@
+UniProt_ID,Top_Paralog_Gene,Paralog_Identity_Pct,Alignment_Length,Identity_Band,Paralog_Orphan_Status,Paralog_Status
+Q13585,MTR1A,52.0,298,Moderate,Confirmed Non-Orphan,Shadow-of-Known
+Q14439,LPAR4,27.4,266,Below-threshold,VERIFY MANUALLY (unflagged - not yet checked),Isolated
+Q49SQ1,CML1,36.7,327,Moderate,VERIFY MANUALLY (unflagged - not yet checked),Unresolved - verify orphan status manually
+Q6NV75,GP162,53.9,445,Moderate,VERIFY MANUALLY (flagged),Unresolved - verify orphan status manually
+Q7Z602,LPAR6,28.5,239,Below-threshold,VERIFY MANUALLY (unflagged - not yet checked),Isolated
+Q86SM5,MRGX1,38.5,283,Moderate,Confirmed Non-Orphan,Shadow-of-Known
+Q8IZ08,GALR1,30.3,290,Moderate,VERIFY MANUALLY (unflagged - not yet checked),Isolated
+Q8N6U8,5HT1A,32.4,207,Moderate,VERIFY MANUALLY (unflagged - not yet checked),Isolated
+Q8NDV2,GPR78,52.0,327,Moderate,Orphan (in study list),Clustered-Orphan
+Q8NGU9,V2R,27.7,314,Below-threshold,VERIFY MANUALLY (unflagged - not yet checked),Isolated
+Q8TDT2,P2RY6,33.0,200,Moderate,VERIFY MANUALLY (unflagged - not yet checked),Unresolved - verify orphan status manually
+Q8TDV2,5HT5A,29.2,226,Below-threshold,VERIFY MANUALLY (unflagged - not yet checked),Isolated
+Q96AM1,MRGRD,37.5,333,Moderate,Confirmed Non-Orphan,Shadow-of-Known
+Q96LB0,MRGX1,83.2,322,Strong,Confirmed Non-Orphan,Shadow-of-Known
+Q96P67,LT4R1,27.8,227,Below-threshold,VERIFY MANUALLY (unflagged - not yet checked),Isolated
+Q96P69,GPR26,52.0,327,Moderate,Orphan (in study list),Clustered-Orphan
+Q99678,PAR2,33.3,273,Moderate,VERIFY MANUALLY (unflagged - not yet checked),Unresolved - verify orphan status manually
+Q99680,ACM4,25.4,228,Below-threshold,VERIFY MANUALLY (unflagged - not yet checked),Isolated
+Q9BZJ7,GPR61,32.7,379,Moderate,VERIFY MANUALLY (unflagged - not yet checked),Unresolved - verify orphan status manually
+Q9Y5Y3,GPR63,55.4,341,Moderate,VERIFY MANUALLY (flagged),Unresolved - verify orphan status manually
+Q86SP6,ADA1A,27.0,204,Below-threshold,VERIFY MANUALLY (unflagged - not yet checked),Isolated

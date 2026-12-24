@@ -1,0 +1,9 @@
+{
+  "gene": "GPR82",
+  "partners": [
+    {
+      "gene": "EFHC2",
+      "string_score": 0.888
+    }
+  ]
+}

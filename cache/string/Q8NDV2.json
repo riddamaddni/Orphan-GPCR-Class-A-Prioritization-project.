@@ -1,0 +1,13 @@
+{
+  "gene": "GPR26",
+  "partners": [
+    {
+      "gene": "ALDH18A1",
+      "string_score": 0.732
+    },
+    {
+      "gene": "GAST",
+      "string_score": 0.709
+    }
+  ]
+}

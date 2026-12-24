@@ -1,0 +1,13 @@
+{
+  "gene": "GPR78",
+  "partners": [
+    {
+      "gene": "LPAR1",
+      "string_score": 0.81
+    },
+    {
+      "gene": "ATF6",
+      "string_score": 0.735
+    }
+  ]
+}
